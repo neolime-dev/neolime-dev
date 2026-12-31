@@ -4,7 +4,6 @@
 
 I build data pipelines, NLP analyses and local-first AI tools. I like turning messy public data (DATASUS, app reviews, Steam market data) into something people can explore.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheuslimaribeiro/)
 [![Blog](https://img.shields.io/badge/Blog-neolime.net-2ea44f)](https://neolime.net)
 
 ## 🧰 Stack
