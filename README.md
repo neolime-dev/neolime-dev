@@ -1,6 +1,6 @@
-# Hi, I'm Matheus 👋
+# Hi 👋
 
-**Data Scientist** · Brasília, Brazil · Data Science & AI student at IESB
+**Data Scientist** 
 
 I build data pipelines, NLP analyses and local-first AI tools. I like turning messy public data (DATASUS, app reviews, Steam market data) into something people can explore.
 
@@ -29,7 +29,7 @@ I build data pipelines, NLP analyses and local-first AI tools. I like turning me
 
 <br>
 
-**Cientista de Dados** em Brasília, estudante de Ciência de Dados e IA no IESB.
+**Cientista de Dados** 
 
 Construo pipelines de dados, análises de NLP e ferramentas de IA que rodam localmente. Gosto de transformar dados públicos bagunçados (DATASUS, avaliações de apps, dados do mercado da Steam) em algo fácil de explorar.
 
